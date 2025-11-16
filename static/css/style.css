@@ -1,0 +1,125 @@
+/* Merge PDF Tool - Custom Styles */
+
+/* Header and Navbar Styles - Matching image-to-jpg converter exactly */
+.header {
+    background-color: #ffffff !important;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+}
+
+.navbar {
+    background-color: #ffffff !important;
+    padding: 0 !important;
+    min-height: auto !important;
+}
+
+.navbar-brand {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0d6efd !important;
+    padding: 0.5rem 0;
+}
+
+.nav-link {
+    color: #212529 !important;
+    padding: 0.5rem 1rem !important;
+    font-weight: 400;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+.navbar-toggler {
+    border: none;
+    padding: 0.25rem 0.5rem;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* Footer Styles - Matching image-to-jpg converter */
+.footer {
+    background-color: #212529 !important;
+    color: #ffffff !important;
+}
+
+.footer p,
+.footer li,
+.footer ul {
+    color: #ffffff !important;
+}
+
+.footer .text-white {
+    color: #ffffff !important;
+}
+
+.footer a {
+    color: #ffffff !important;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #0d6efd !important;
+}
+
+.footer .text-primary {
+    color: #0d6efd !important;
+}
+
+.footer h5,
+.footer h6 {
+    color: #0d6efd !important;
+}
+
+.footer hr {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Additional custom styles if needed */
+.upload-area:hover {
+    border-color: #667eea !important;
+    cursor: pointer;
+}
+
+.file-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1) !important;
+}
+
+.file-item.dragging {
+    opacity: 0.5;
+}
+
+.ad-placeholder {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f9fa;
+    border: 1px dashed #dee2e6;
+    border-radius: 8px;
+}
+
+.ad-content {
+    text-align: center;
+}
+
+.ad-size {
+    font-size: 0.8rem;
+    color: #6c757d;
+    margin-top: 5px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .upload-content {
+        padding: 2rem !important;
+    }
+    
+    .file-item {
+        font-size: 0.9rem;
+    }
+}
+
+

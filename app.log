@@ -1,0 +1,69 @@
+2025-11-13 00:24:06,700 - __main__ - INFO - Starting Merge PDF Tool service
+2025-11-13 00:24:06,734 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.182.12.154:5000
+2025-11-13 00:24:06,734 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-13 00:24:19,207 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 00:24:19] "GET / HTTP/1.1" 200 -
+2025-11-13 00:24:19,774 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 00:24:19] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-13 00:24:19,907 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 00:24:19] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-11-13 00:25:02,008 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 00:25:02] "POST /merge HTTP/1.1" 200 -
+2025-11-13 22:51:24,149 - __main__ - INFO - Starting Merge PDF Tool service
+2025-11-13 22:51:24,176 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://127.0.0.1:5000
+2025-11-13 22:51:24,178 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-13 22:51:31,140 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 22:51:31] "GET / HTTP/1.1" 200 -
+2025-11-13 22:51:31,515 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 22:51:31] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-13 22:51:31,553 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 22:51:31] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-11-13 22:51:31,901 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 22:51:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-14 00:09:28,316 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:09:28] "POST /merge HTTP/1.1" 200 -
+2025-11-14 00:19:04,442 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:04] "GET / HTTP/1.1" 200 -
+2025-11-14 00:19:04,567 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:04] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-14 00:19:04,689 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-14 00:19:16,312 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:16] "GET / HTTP/1.1" 200 -
+2025-11-14 00:19:16,345 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-14 00:19:16,572 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:16] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-14 00:19:38,079 - __main__ - INFO - Starting Merge PDF Tool service
+2025-11-14 00:19:38,134 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.182.12.154:5000
+2025-11-14 00:19:38,134 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 00:19:42,545 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:42] "GET / HTTP/1.1" 200 -
+2025-11-14 00:19:43,066 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-14 00:19:43,118 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:43] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-14 00:19:45,196 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:45] "GET / HTTP/1.1" 200 -
+2025-11-14 00:19:45,260 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-14 00:19:45,463 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:19:45] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-14 00:20:13,875 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:20:13] "POST /merge HTTP/1.1" 200 -
+2025-11-14 00:23:50,804 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:23:50] "GET / HTTP/1.1" 200 -
+2025-11-14 00:23:50,843 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:23:50] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-14 00:23:51,075 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:23:51] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-14 00:24:00,891 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:24:00] "GET / HTTP/1.1" 200 -
+2025-11-14 00:24:00,932 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:24:00] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-14 00:24:01,142 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:24:01] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-14 00:24:02,881 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:24:02] "GET / HTTP/1.1" 200 -
+2025-11-14 00:24:02,949 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:24:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-14 00:24:03,127 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:24:03] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-14 00:26:32,525 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:26:32] "GET / HTTP/1.1" 200 -
+2025-11-14 00:26:32,565 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:26:32] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-14 00:26:32,802 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:26:32] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-14 00:26:36,071 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:26:36] "GET / HTTP/1.1" 200 -
+2025-11-14 00:26:36,120 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:26:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-14 00:26:36,342 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:26:36] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-14 00:26:43,968 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:26:43] "[33mGET /contact.html HTTP/1.1[0m" 404 -
+2025-11-14 00:28:40,077 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:28:40] "GET / HTTP/1.1" 200 -
+2025-11-14 00:28:40,139 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:28:40] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-14 00:28:40,336 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 00:28:40] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-15 18:57:48,341 - __main__ - INFO - Starting Merge PDF Tool service
+2025-11-15 18:57:48,392 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.182.12.154:5000
+2025-11-15 18:57:48,393 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-15 18:57:58,454 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 18:57:58] "GET / HTTP/1.1" 200 -
+2025-11-15 18:57:59,008 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 18:57:59] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-15 18:57:59,188 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 18:57:59] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-11-15 18:58:29,713 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 18:58:29] "POST /merge HTTP/1.1" 200 -
